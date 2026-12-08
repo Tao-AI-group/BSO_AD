@@ -30,5 +30,4 @@ cited in the original submission.
 ## [v1.0] - 2026-05-21
 
 Initial release, corresponding to the original submission.
-- Archived on Zenodo: https://doi.org/10.5281/zenodo.20328264
 - Included in this repository as archived_versions/BSO_AD_v1.0.owl.
