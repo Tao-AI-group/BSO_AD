@@ -11,6 +11,8 @@ cited in the original submission.
 ### Added
 - License declaration in the ontology header (dcterms:license, CC BY 4.0) and a LICENSE file.
 - Version metadata in the ontology header (owl:versionIRI and owl:versionInfo).
+- Disjointness axioms between the BSF branch (Element_Relevant_to_Behavior_Social_Factor)
+  and each top-level ADRD-related class.
 - skos:exactMatch mappings of top-level classes to OBO ontologies: Disease (MONDO:0000001),
   Gene (SO:0000704), Protein (PR:000000001), Pathway (PW:0000001),
   Anatomical_Part (UBERON:0001062), Symptom (SYMP:0000462),
