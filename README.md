@@ -1,4 +1,4 @@
-# BSO-AD: Behavioral Social Data and Knowledge Ontology for ADRD
+# BSO-AD: Behavioral Social Data and Knowledge Ontology for Alzheimer's Disease and Related Dementias
 
 ## Overview
 
